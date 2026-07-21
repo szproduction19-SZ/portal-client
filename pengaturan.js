@@ -8,6 +8,6 @@ const CONFIG_APP = {
     namaVendor: "SZ PRODUCTION",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo",
+    googleApiKey: "AIzaSyDeaFFKFhLdv357CMRtzKUi6IST6kJJoJk",
     whatsappAdmin: "6289694777287" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
 };
